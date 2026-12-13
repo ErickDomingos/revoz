@@ -1,6 +1,6 @@
 // Configuração central: ajustem aqui, sem mexer no resto do código.
 
-export const API_URL = "https://perhaps-confidential-shorts-nicole.trycloudflare.com";
+export const API_URL = "https://refugees-shortcuts-jacket-falling.trycloudflare.com";
 // Ajustem depois de medir o tempo real do RVC.
 export const TIMEOUT_API_MS = 120000;
 
